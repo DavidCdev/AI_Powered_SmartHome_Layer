@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "smarthome_layer"
+version = "0.1.0"
+description = "AI-assisted Home Assistant layer for automation review, validation, and dashboard generation"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+requests = "^2.31.0"
+PyYAML = "^6.0"
+openai = "^1.8.0"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.scripts]
+smarthome = "smarthome_layer.cli:main"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

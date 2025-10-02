@@ -1,0 +1,15 @@
+# Example configuration - copy to config.yaml and fill in secrets
+home_assistant:
+  base_url: "http://your-homeassistant:8123"
+  token: "LONG_LIVED_ACCESS_TOKEN"
+  # Optional: an endpoint that accepts patch uploads for automated apply. Provide with caution.
+  # apply_endpoint: "https://your-ha-proxy.local/api/apply_patch"
+
+openai:
+  api_key: "sk-..."
+  model: "gpt-4o-mini"  # or your preferred model
+
+settings:
+  max_delay_seconds: 300
+  check_overlapping_triggers: true
+  changelog_dir: "changelogs"
