@@ -40,3 +40,4 @@ class AIClient:
             return json.loads(text)
         except Exception:
             return {"summary": text.splitlines()[0] if text else "", "suggestions": [text], "severity": "medium"}
+
