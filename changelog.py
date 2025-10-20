@@ -25,3 +25,4 @@ class ChangelogManager:
         file_path = self.dir / f"{entry_id}-{safe_time}.json"
         file_path.write_text(json.dumps(entry, indent=2))
         return entry
+
