@@ -13,3 +13,4 @@ settings:
   max_delay_seconds: 300
   check_overlapping_triggers: true
   changelog_dir: "changelogs"
+
