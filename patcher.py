@@ -52,3 +52,4 @@ def apply_patch_locally(patch_path: Path) -> bool:
         return True
     except Exception:
         return False
+
