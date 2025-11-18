@@ -71,3 +71,4 @@ smarthome generate-dashboard --type locks
 ---
 
 For more details, see `smarthome_layer/` source files and run `smarthome --help`.
+
