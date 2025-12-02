@@ -16,3 +16,4 @@ def test_overlapping_triggers_detected():
     a = Analyzer(states, services, {"max_delay_seconds": 300})
     report = a.validate_automation(automation)
     assert any(i for i in report["issues"] if i["type"] == "overlapping_triggers")
+
