@@ -8,3 +8,4 @@ def test_create_patch_contains_diff():
     text = patch_path.read_text()
     assert "--- original.yaml" in text or "diff --git" in text
     assert "switch.turn_on" in text and "switch.turn_off" in text
+
