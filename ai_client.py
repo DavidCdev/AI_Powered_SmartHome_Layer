@@ -41,3 +41,4 @@ class AIClient:
         except Exception:
             return {"summary": text.splitlines()[0] if text else "", "suggestions": [text], "severity": "medium"}
 
+
