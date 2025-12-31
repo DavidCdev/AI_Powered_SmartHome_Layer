@@ -26,3 +26,4 @@ class ChangelogManager:
         file_path.write_text(json.dumps(entry, indent=2))
         return entry
 
+
